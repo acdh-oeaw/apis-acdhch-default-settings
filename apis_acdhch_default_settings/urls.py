@@ -8,12 +8,12 @@ from django.views.generic import TemplateView
 
 from apis_acdhch_default_settings.views import Imprint
 
-from apis_core.apis_entities.api_views import GetEntityGeneric
+from apis_core.entities.views import CanonicalEntity
 
 urlpatterns = [
     path("apis/", include("apis_core.urls", namespace="apis")),
     path("api-auth/", include("rest_framework.urls", namespace="rest_framework")),
-    path("entity/<int:pk>/", GetEntityGeneric.as_view(), name="GetEntityGenericRoot"),
+    path("entity/<int:pk>/", CanonicalEntity.as_view(), name="canonical-entity"),
     path("admin/", admin.site.urls),
 ]
 urlpatterns += staticfiles_urlpatterns()
