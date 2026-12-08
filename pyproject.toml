@@ -28,6 +28,7 @@ dependencies = [
     "apis-acdhch-django-auditlog>=0.2.1",
     "gunicorn>24,<25",
     "django-debug-toolbar",
+    "rdflib>=7.1.4",
 ]
 [project.urls]
 source = "https://github.com/acdh-oeaw/apis-acdhch-default-settings"
