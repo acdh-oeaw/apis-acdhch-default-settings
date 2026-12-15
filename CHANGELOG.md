@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.25.0](https://github.com/acdh-oeaw/apis-acdhch-default-settings/compare/v2.24.2...v2.25.0) (2026-12-15)
+
+
+### Features
+
+* **renderers:** ship a `PfpTTLRenderer` class ([ba08e49](https://github.com/acdh-oeaw/apis-acdhch-default-settings/commit/ba08e496bb9ea2327266522ef8c4d8f4dad87921))
+* **serializers:** ship a custom `E21_PersonPfpTurtleSerializer` ([3a2ffba](https://github.com/acdh-oeaw/apis-acdhch-default-settings/commit/3a2ffba495cc1247c14148a387497b14da782c04))
+* **settings:** add `PfpTTLRenderer` to drf renderer classes ([4837eb4](https://github.com/acdh-oeaw/apis-acdhch-default-settings/commit/4837eb47640d63003550f51bcfd23d9fb4059541))
+* **urls:** switch to canonical entity endpoint ([3b72262](https://github.com/acdh-oeaw/apis-acdhch-default-settings/commit/3b72262693d82d0f3685957ec99c6746f212682c))
+
 ## [2.24.2](https://github.com/acdh-oeaw/apis-acdhch-default-settings/compare/v2.24.1...v2.24.2) (2026-11-09)
 
 
