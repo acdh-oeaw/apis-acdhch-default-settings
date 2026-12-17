@@ -280,9 +280,9 @@ LOGIN_REDIRECT_URL = "/apis/overview"
 REST_FRAMEWORK["DEFAULT_RENDERER_CLASSES"] = [  # noqa: F405
     "rest_framework.renderers.JSONRenderer",
     "rest_framework.renderers.BrowsableAPIRenderer",
+    "apis_acdhch_default_settings.renderers.PfpTTLRenderer",
     "apis_core.generic.renderers.CidocTTLRenderer",
     "apis_core.generic.renderers.CidocXMLRenderer",
-    "apis_acdhch_default_settings.renderers.PfpTTLRenderer",
 ]
 
 
