@@ -1,7 +1,7 @@
-from apis_core.generic.renderers import GenericRDFBaseRenderer
+from apis_core.generic.renderers import CidocTTLRenderer
 
 
-class PfpTTLRenderer(GenericRDFBaseRenderer):
-    format = "pfp/turtle"
-    media_type = "text/turtle"
-    rdflib_format = "turtle"
+class PfpTTLRenderer(CidocTTLRenderer):
+    format = "ttl+pfp"
+    media_type = "text/turtle+pfp"
+    serializer_prefix = "pfp"

@@ -3,7 +3,7 @@ from rdflib import Namespace
 from apis_core.entities.serializers import E21_PersonCidocSerializer
 
 
-class E21_PersonPfpTurtleSerializer(E21_PersonCidocSerializer):
+class E21_PersonPfpSerializer(E21_PersonCidocSerializer):
     def to_representation(self, instance):
         g = super().to_representation(instance)
 
